@@ -15,8 +15,8 @@
       "start_iso": "2026-11-29T13:00:00",
       "start_time": "1:00 PM PT",
       "start_time_raw": "1:00 PM",
-      "title": "Kaosamai Thai",
-      "vendor": "Kaosamai Thai",
+      "title": "No Truck Today",
+      "vendor": "No Truck Today",
       "venue": "Stoup Brewing - Ballard",
       "venue_key": "stoup-ballard",
       "venue_url": "https://www.stoupbrewing.com/ballard/"
@@ -591,5 +591,5 @@
   "timezone_label": "PT",
   "timezone_note": "All event times are in Pacific Time (PT).",
   "total_events": 34,
-  "updated": "2026-11-29T19:10:01.403236+00:00"
+  "updated": "2026-11-29T20:10:02.254558+00:00"
 }
