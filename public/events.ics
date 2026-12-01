@@ -112,6 +112,19 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Paparepas
+DTSTART:20261202T000000Z
+DTEND:20261202T050000Z
+DTSTAMP:20261202T000000Z
+UID:b70f21aeda6d1b3d6aa34e459dc2bf2d2ad5e38e@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Hallava Falafel
 DTSTART:20261203T000000Z
 DTEND:20261203T040000Z
