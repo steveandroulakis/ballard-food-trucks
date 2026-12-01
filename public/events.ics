@@ -112,6 +112,71 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Hallava Falafel
+DTSTART:20261203T000000Z
+DTEND:20261203T040000Z
+DTSTAMP:20261203T000000Z
+UID:1f55bdb8d743b66b1a414e9575369fdf9edabbd2@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Heart in Seoul
+DTSTART:20261204T000000Z
+DTEND:20261204T040000Z
+DTSTAMP:20261204T000000Z
+UID:522a331bacc54b56d5696bbab8c80d6a86db700b@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WISEGUY ITALIAN
+DTSTART:20261205T000000Z
+DTEND:20261205T040000Z
+DTSTAMP:20261205T000000Z
+UID:c69a47cbc7d261a7f0063080fb63febb72cd708a@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wich Came First
+DTSTART:20261205T210000Z
+DTEND:20261206T040000Z
+DTSTAMP:20261205T210000Z
+UID:b5da47c4f81a1f66eabb7b49b7f1f457bfd7bd16@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tacos & Beer
+DTSTART:20261206T210000Z
+DTEND:20261207T040000Z
+DTSTAMP:20261206T210000Z
+UID:68975bb0987ec6940e262f3d82d7b2577523b767@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Empanadas El Pachi
 DTSTART:20261201T000000Z
 DTEND:20261201T040000Z
