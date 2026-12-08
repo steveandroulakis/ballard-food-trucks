@@ -419,19 +419,6 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Off the Rez
-DTSTART:20261208T010000Z
-DTEND:20261208T050000Z
-DTSTAMP:20261208T010000Z
-UID:a333986669b7523edf7d0bf412a836bcd14db83c@around-the-grounds
-DESCRIPTION:Original event: Dinner: Off the Rez\n\nCurated by Ballard Food
-  Trucks.\nSee the latest schedule and explore more events:\nhttps://ballar
- dfoodtrucks.com\n\nTimes may change\; check before heading out.
-LOCATION:Chuck's Hop Shop Greenwood
-TRANSP:TRANSPARENT
-URL:https://ballardfoodtrucks.com
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Kaosamai Thai
 DTSTART:20261209T010000Z
 DTEND:20261209T050000Z
