@@ -112,15 +112,79 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Check Instagram @BaleBreaker
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-DTSTAMP:20261208T000000Z
-UID:8c1bfb63d69d870b8809027779a46ad0b2aa0d52@around-the-grounds
-DESCRIPTION:Food truck schedule not available - check Instagram or website
-  directly\n\nHours not published.\n\nCurated by Ballard Food Trucks.\nSee 
- the latest schedule and explore more events:\nhttps://ballardfoodtrucks.co
- m\n\nTimes may change\; check before heading out.
+SUMMARY:El Gran Taco
+DTSTART:20261209T000000Z
+DTEND:20261209T040000Z
+DTSTAMP:20261209T000000Z
+UID:1d1f9934685e5da7f87733a1cc14b3d87364b85a@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Split Open and Melt
+DTSTART:20261210T000000Z
+DTEND:20261210T040000Z
+DTSTAMP:20261210T000000Z
+UID:6cc87c53b0e91de8dadfcecd21f051f2de59017c@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sabor Boricua PNW
+DTSTART:20261211T000000Z
+DTEND:20261211T040000Z
+DTSTAMP:20261211T000000Z
+UID:980051774f27ee2b54976acb68cb420e58bdbef2@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Paparepas
+DTSTART:20261212T000000Z
+DTEND:20261212T050000Z
+DTSTAMP:20261212T000000Z
+UID:da69a67e261c23a0f6711ff329db07bba64ceb0a@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Outsider BBQ
+DTSTART:20261212T210000Z
+DTEND:20261213T040000Z
+DTSTAMP:20261212T210000Z
+UID:f4059ff0528cd35cc53fad87411e2bb922d02684@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tacos & Beer
+DTSTART:20261213T210000Z
+DTEND:20261214T040000Z
+DTSTAMP:20261213T210000Z
+UID:404f7b06e82af73e3780c892a89776ff34291ec7@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
 LOCATION:Yonder Cider & Bale Breaker - Ballard
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
