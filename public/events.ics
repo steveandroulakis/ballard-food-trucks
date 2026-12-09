@@ -177,6 +177,19 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Wood Shop BBQ
+DTSTART:20261216T000000Z
+DTEND:20261216T040000Z
+DTSTAMP:20261216T000000Z
+UID:9e992e483782918daf28a50754d616668e46c0ef@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Hallava Falafel
 DTSTART:20261217T000000Z
 DTEND:20261217T040000Z

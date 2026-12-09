@@ -224,6 +224,23 @@
       "venue_url": "https://www.bbycballard.com/food-trucks-1-1"
     },
     {
+      "date": "2026-12-15T16:00:00.975000",
+      "description": null,
+      "end_iso": "2026-12-15T20:00:00.975000",
+      "end_time": "8:00 PM PT",
+      "end_time_raw": "8:00 PM",
+      "extraction_method": "html",
+      "location": "Yonder Cider & Bale Breaker - Ballard",
+      "start_iso": "2026-12-15T16:00:00.975000",
+      "start_time": "4:00 PM PT",
+      "start_time_raw": "4:00 PM",
+      "title": "Wood Shop BBQ",
+      "vendor": "Wood Shop BBQ",
+      "venue": "Yonder Cider & Bale Breaker - Ballard",
+      "venue_key": "yonder-balebreaker",
+      "venue_url": "https://www.bbycballard.com/food-trucks-1-1"
+    },
+    {
       "date": "2026-12-16T16:00:00.975000",
       "description": null,
       "end_iso": "2026-12-16T20:00:00.975000",
@@ -843,6 +860,6 @@
   "timezone": "America/Los_Angeles",
   "timezone_label": "PT",
   "timezone_note": "All event times are in Pacific Time (PT).",
-  "total_events": 49,
-  "updated": "2026-12-09T18:10:01.354735+00:00"
+  "total_events": 50,
+  "updated": "2026-12-09T19:10:02.685624+00:00"
 }
