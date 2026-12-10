@@ -511,14 +511,14 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Off the Rez
+SUMMARY:TBD
 DTSTART:20261215T010000Z
 DTEND:20261215T050000Z
 DTSTAMP:20261215T010000Z
-UID:95791fa2298b1312b6b2ff0c680aafef01763875@around-the-grounds
-DESCRIPTION:Original event: Dinner: Off the Rez\n\nCurated by Ballard Food
-  Trucks.\nSee the latest schedule and explore more events:\nhttps://ballar
- dfoodtrucks.com\n\nTimes may change\; check before heading out.
+UID:c90792bd3b5e9bf607680d32b637212fc87f96a7@around-the-grounds
+DESCRIPTION:Original event: Dinner: TBD\n\nCurated by Ballard Food Trucks.
+ \nSee the latest schedule and explore more events:\nhttps://ballardfoodtru
+ cks.com\n\nTimes may change\; check before heading out.
 LOCATION:Chuck's Hop Shop Greenwood
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
