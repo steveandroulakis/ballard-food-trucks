@@ -13,8 +13,8 @@
       "start_iso": "2026-12-10T17:00:00",
       "start_time": "5:00 PM PT",
       "start_time_raw": "5:00 PM",
-      "title": "Birrieria Pepe El Toro",
-      "vendor": "Birrieria Pepe El Toro",
+      "title": "Georgia's Greek",
+      "vendor": "Georgia's Greek",
       "venue": "Stoup Brewing - Ballard",
       "venue_key": "stoup-ballard",
       "venue_url": "https://www.stoupbrewing.com/ballard/"
@@ -861,5 +861,5 @@
   "timezone_label": "PT",
   "timezone_note": "All event times are in Pacific Time (PT).",
   "total_events": 50,
-  "updated": "2026-12-10T21:10:01.668328+00:00"
+  "updated": "2026-12-10T22:10:03.079796+00:00"
 }
