@@ -485,14 +485,15 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TBD
+SUMMARY:Max's Burgers and Wings
 DTSTART:20261215T010000Z
 DTEND:20261215T050000Z
 DTSTAMP:20261215T010000Z
-UID:c90792bd3b5e9bf607680d32b637212fc87f96a7@around-the-grounds
-DESCRIPTION:Original event: Dinner: TBD\n\nCurated by Ballard Food Trucks.
- \nSee the latest schedule and explore more events:\nhttps://ballardfoodtru
- cks.com\n\nTimes may change\; check before heading out.
+UID:694498b3212edeeb9d7cf721c6f26ebb43549bb3@around-the-grounds
+DESCRIPTION:Original event: Dinner: Max's Burgers and Wings\n\nCurated by 
+ Ballard Food Trucks.\nSee the latest schedule and explore more events:\nht
+ tps://ballardfoodtrucks.com\n\nTimes may change\; check before heading out
+ .
 LOCATION:Chuck's Hop Shop Greenwood
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
