@@ -138,11 +138,11 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:WISEGUY ITALIAN
+SUMMARY:Paparepas
 DTSTART:20261219T000000Z
 DTEND:20261219T040000Z
 DTSTAMP:20261219T000000Z
-UID:0cb5426c14d80ae810972024ab0175d6f8b46c69@around-the-grounds
+UID:4fbd5656b0fdf3b1a0615dc36fe448fce1a10c1b@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
