@@ -432,6 +432,97 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:T'Juana
+DTSTART:20261219T010000Z
+DTEND:20261219T050000Z
+DTSTAMP:20261219T010000Z
+UID:0b373daff802fcda4df7224b27204bf1f2b701d7@around-the-grounds
+DESCRIPTION:Original event: Dinner: T'Juana\n\nCurated by Ballard Food Tru
+ cks.\nSee the latest schedule and explore more events:\nhttps://ballardfoo
+ dtrucks.com\n\nTimes may change\; check before heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tat's Deli
+DTSTART:20261219T200000Z
+DTEND:20261220T030000Z
+DTSTAMP:20261219T200000Z
+UID:741d268292adac5affc9b6eda34ecaac3261723a@around-the-grounds
+DESCRIPTION:Original event: Tat's Deli\n\nCurated by Ballard Food Trucks.\
+ nSee the latest schedule and explore more events:\nhttps://ballardfoodtruc
+ ks.com\n\nTimes may change\; check before heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Good Morning Tacos
+DTSTART:20261220T170000Z
+DTEND:20261220T230000Z
+DTSTAMP:20261220T170000Z
+UID:b6cba780b1b0e2eb405023ca50d295bbefbb69b5@around-the-grounds
+DESCRIPTION:Original event: Brunch: Good Morning Tacos\n\nCurated by Balla
+ rd Food Trucks.\nSee the latest schedule and explore more events:\nhttps:/
+ /ballardfoodtrucks.com\n\nTimes may change\; check before heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Georgia's Greek
+DTSTART:20261221T000000Z
+DTEND:20261221T050000Z
+DTSTAMP:20261221T000000Z
+UID:dc8e5908470564091bdf7392c3caa0905606eb8a@around-the-grounds
+DESCRIPTION:Original event: Dinner: Georgia's Greek\n\nCurated by Ballard 
+ Food Trucks.\nSee the latest schedule and explore more events:\nhttps://ba
+ llardfoodtrucks.com\n\nTimes may change\; check before heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Max's Burger and Wings
+DTSTART:20261222T010000Z
+DTEND:20261222T050000Z
+DTSTAMP:20261222T010000Z
+UID:cc599d77c3baaae0fb5b2c587e5597bbf5c53c17@around-the-grounds
+DESCRIPTION:Original event: Dinner: Max's Burger and Wings\n\nCurated by B
+ allard Food Trucks.\nSee the latest schedule and explore more events:\nhtt
+ ps://ballardfoodtrucks.com\n\nTimes may change\; check before heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kaosamai Thai
+DTSTART:20261223T010000Z
+DTEND:20261223T050000Z
+DTSTAMP:20261223T010000Z
+UID:2f3973bc5555c3193472fff4dba9c69812226f51@around-the-grounds
+DESCRIPTION:Original event: Dinner: Kaosamai Thai\n\nCurated by Ballard Fo
+ od Trucks.\nSee the latest schedule and explore more events:\nhttps://ball
+ ardfoodtrucks.com\n\nTimes may change\; check before heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chick'n Fix
+DTSTART:20261224T010000Z
+DTEND:20261224T050000Z
+DTSTAMP:20261224T010000Z
+UID:fbb009d1cef6a8d9c1b472570d1a6699380a2587@around-the-grounds
+DESCRIPTION:Original event: Dinner: Chick'n Fix\n\nCurated by Ballard Food
+  Trucks.\nSee the latest schedule and explore more events:\nhttps://ballar
+ dfoodtrucks.com\n\nTimes may change\; check before heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Impeckable Chicken
 DTSTART:20261219T010000Z
 DTEND:20261219T050000Z
