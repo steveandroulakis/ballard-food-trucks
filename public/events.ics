@@ -9,10 +9,10 @@ X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
 SUMMARY:El Pirata Tortas Y Burritos / Now Make Me A Sandwich
-DTSTART:20261219T210000Z
-DTEND:20261220T030000Z
-DTSTAMP:20261219T210000Z
-UID:621c912d71b05434dd0807e1275c3b79d4d31ea0@around-the-grounds
+DTSTART:20261220T210000Z
+DTEND:20261221T030000Z
+DTSTAMP:20261220T210000Z
+UID:b964a3eae6a43aec485af55c979fe47b3a83bb6a@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
@@ -22,10 +22,10 @@ URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Where Ya At Matt
-DTSTART:20261221T010000Z
-DTEND:20261221T040000Z
-DTSTAMP:20261221T010000Z
-UID:3ae491f52c51fd4d81c6b1730bde8a2a4dc9a766@around-the-grounds
+DTSTART:20261222T010000Z
+DTEND:20261222T040000Z
+DTSTAMP:20261222T010000Z
+UID:6844f24c3494e9f66a096404003685c5d5931fd5@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
@@ -35,10 +35,10 @@ URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Max's Burgers & Wings
-DTSTART:20261222T010000Z
-DTEND:20261222T040000Z
-DTSTAMP:20261222T010000Z
-UID:b755932fc81d7b2e3323360953fe31545893cd56@around-the-grounds
+DTSTART:20261223T010000Z
+DTEND:20261223T040000Z
+DTSTAMP:20261223T010000Z
+UID:cf82cb29970031b7d20718cc570990be5714cf0a@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
@@ -48,10 +48,10 @@ URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El Gran Taco
-DTSTART:20261223T010000Z
-DTEND:20261223T040000Z
-DTSTAMP:20261223T010000Z
-UID:7df67bdbd8360ef2cebbc43cc506153478544ef8@around-the-grounds
+DTSTART:20261224T010000Z
+DTEND:20261224T040000Z
+DTSTAMP:20261224T010000Z
+UID:234985830118c3dcfc45cb83077ada68c68e864c@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
@@ -61,10 +61,10 @@ URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Birrieria Pepe El Toro
-DTSTART:20261224T010000Z
-DTEND:20261224T040000Z
-DTSTAMP:20261224T010000Z
-UID:6f8d236879e12caeecd243abb706d550334d5175@around-the-grounds
+DTSTART:20261225T010000Z
+DTEND:20261225T040000Z
+DTSTAMP:20261225T010000Z
+UID:90c552831f931c7380a360941d7a3ee21acfee76@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
@@ -74,10 +74,10 @@ URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El Sabor Boricua
-DTSTART:20261225T010000Z
-DTEND:20261225T050000Z
-DTSTAMP:20261225T010000Z
-UID:f35294009c3e0eb31915b34426059d6d19f99f20@around-the-grounds
+DTSTART:20261226T010000Z
+DTEND:20261226T050000Z
+DTSTAMP:20261226T010000Z
+UID:43f92810faf09645e5470a59abe40ce67d29af0f@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
@@ -87,10 +87,10 @@ URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tat's Truck
-DTSTART:20261225T210000Z
-DTEND:20261226T040000Z
-DTSTAMP:20261225T210000Z
-UID:a3cd993c0e84b69966d03c1f3fb8d176fb0a0599@around-the-grounds
+DTSTART:20261226T210000Z
+DTEND:20261227T040000Z
+DTSTAMP:20261226T210000Z
+UID:3bab9f0215a4ee6bfed30e6e1495c38b6cbee854@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
@@ -100,27 +100,14 @@ URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kaosamai Thai
-DTSTART:20261226T210000Z
-DTEND:20261227T030000Z
-DTSTAMP:20261226T210000Z
-UID:f6fad83132db61cbafbbff5162a8fb63d47c266e@around-the-grounds
+DTSTART:20261227T210000Z
+DTEND:20261228T030000Z
+DTSTAMP:20261227T210000Z
+UID:658f86c884a63762bc57f727bc0b512ff9f8c864@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
 LOCATION:Stoup Brewing - Ballard
-TRANSP:TRANSPARENT
-URL:https://ballardfoodtrucks.com
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wich Came First
-DTSTART:20261219T210000Z
-DTEND:20261220T030000Z
-DTSTAMP:20261219T210000Z
-UID:5f0ade0b188e41ca0893f4c8d2d2d7a0f5115707@around-the-grounds
-DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
- xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
- heck before heading out.
-LOCATION:Yonder Cider & Bale Breaker - Ballard
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
@@ -203,29 +190,15 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Burger Planet
-DTSTART:20261220T000000Z
-DTEND:20261220T040000Z
-DTSTAMP:20261220T000000Z
-UID:a1ed4598c51e44f68fac083bbc74c101f396627a@around-the-grounds
+SUMMARY:Tacos & Beer
+DTSTART:20261227T210000Z
+DTEND:20261228T040000Z
+DTSTAMP:20261227T210000Z
+UID:211fda276b3801a95761b13ac20c0052cf3864df@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
-LOCATION:Obec Brewing
-TRANSP:TRANSPARENT
-URL:https://ballardfoodtrucks.com
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Momo Express
-DTSTART:20261219T210000Z
-DTEND:20261220T040000Z
-DTSTAMP:20261219T210000Z
-UID:3a2baabc7225eb1dbe57b4204e9f3125965106ae@around-the-grounds
-DESCRIPTION:https://urbanfamilybrewing.com/events/momo-express-26/\n\nCura
- ted by Ballard Food Trucks.\nSee the latest schedule and explore more even
- ts:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; check before head
- ing out.
-LOCATION:Urban Family Brewing
+LOCATION:Yonder Cider & Bale Breaker - Ballard
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
@@ -328,15 +301,33 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tacos And Burgers Express
-DTSTART:20261219T170000Z
-DTEND:20261220T050000Z
-DTSTAMP:20261219T170000Z
-UID:9f30b5e71ca343532e8243bab743475d01042824@around-the-grounds
-DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
- xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
- heck before heading out.
-LOCATION:Channel Marker Cider
+SUMMARY:9th and Hennepin
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261227T000000Z
+UID:cec4c14b0a6eb8142c69831fa11a276f4689009f@around-the-grounds
+DESCRIPTION:https://urbanfamilybrewing.com/events/9th-and-hennepin-50/\n\n
+ Hours uncertain - check the schedule. Shown as an all-day entry\, not all-
+ day service.\nReported hours (parsed): 2026-12-27 08:00 PST - 2026-12-27 2
+ 1:00 PST.\nSource: https://urbanfamilybrewing.com/home/calendar/\n\nCurate
+ d by Ballard Food Trucks.\nSee the latest schedule and explore more events
+ :\nhttps://ballardfoodtrucks.com\n\nTimes may change\; check before headin
+ g out.
+LOCATION:Urban Family Brewing
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Now Make Me A Sandwich
+DTSTART:20261227T210000Z
+DTEND:20261228T030000Z
+DTSTAMP:20261227T210000Z
+UID:156baaefb34bba3137c33e619d80c69ea13de5dc@around-the-grounds
+DESCRIPTION:https://urbanfamilybrewing.com/events/now-make-me-a-sandwich-2
+ 5/\n\nCurated by Ballard Food Trucks.\nSee the latest schedule and explore
+  more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; check b
+ efore heading out.
+LOCATION:Urban Family Brewing
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
@@ -432,15 +423,15 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tat's Deli
-DTSTART:20261219T200000Z
-DTEND:20261220T030000Z
-DTSTAMP:20261219T200000Z
-UID:741d268292adac5affc9b6eda34ecaac3261723a@around-the-grounds
-DESCRIPTION:Original event: Tat's Deli\n\nCurated by Ballard Food Trucks.\
- nSee the latest schedule and explore more events:\nhttps://ballardfoodtruc
- ks.com\n\nTimes may change\; check before heading out.
-LOCATION:Chuck's Hop Shop Greenwood
+SUMMARY:Tacos And Burgers Express
+DTSTART:20261227T170000Z
+DTEND:20261228T050000Z
+DTSTAMP:20261227T170000Z
+UID:a090621bdf54f3e874fb02d8f191e92dfe7ea623@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Channel Marker Cider
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
@@ -523,15 +514,15 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Oskar's Pizza
-DTSTART:20261220T010000Z
-DTEND:20261220T050000Z
-DTSTAMP:20261220T010000Z
-UID:56f0bc748b557439c6948d06d3200e4ddaa97bf7@around-the-grounds
-DESCRIPTION:Cuisine: Italian\, Pizza\n\nCurated by Ballard Food Trucks.\nS
- ee the latest schedule and explore more events:\nhttps://ballardfoodtrucks
- .com\n\nTimes may change\; check before heading out.
-LOCATION:Saleh's Corner
+SUMMARY:Momo Express
+DTSTART:20261227T200000Z
+DTEND:20261228T040000Z
+DTSTAMP:20261227T200000Z
+UID:00c96ef0fa1230fedc44a910e2d4d79ceb755eaa@around-the-grounds
+DESCRIPTION:Original event: Momo Express\n\nCurated by Ballard Food Trucks
+ .\nSee the latest schedule and explore more events:\nhttps://ballardfoodtr
+ ucks.com\n\nTimes may change\; check before heading out.
+LOCATION:Chuck's Hop Shop Greenwood
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
@@ -622,6 +613,19 @@ UID:cd335770c471d2acdef52bf022d6b18456a0d8ea@around-the-grounds
 DESCRIPTION:Cuisine: Italian\, Pizza\n\nCurated by Ballard Food Trucks.\nS
  ee the latest schedule and explore more events:\nhttps://ballardfoodtrucks
  .com\n\nTimes may change\; check before heading out.
+LOCATION:Saleh's Corner
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pumpkin Thai
+DTSTART:20261228T010000Z
+DTEND:20261228T050000Z
+DTSTAMP:20261228T010000Z
+UID:21328b96fa5063391b2020f3cfafe4279523dcc6@around-the-grounds
+DESCRIPTION:Cuisine: Asian\, Thai\, Vegetarian\n\nCurated by Ballard Food 
+ Trucks.\nSee the latest schedule and explore more events:\nhttps://ballard
+ foodtrucks.com\n\nTimes may change\; check before heading out.
 LOCATION:Saleh's Corner
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
