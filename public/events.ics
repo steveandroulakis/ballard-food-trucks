@@ -510,14 +510,14 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sabor Boricua
+SUMMARY:TBD
 DTSTART:20261226T200000Z
 DTEND:20261227T040000Z
 DTSTAMP:20261226T200000Z
-UID:73709f593b328b2dcd06df58e0d4e48f37699527@around-the-grounds
-DESCRIPTION:Original event: Dinner: Sabor Boricua\n\nCurated by Ballard Fo
- od Trucks.\nSee the latest schedule and explore more events:\nhttps://ball
- ardfoodtrucks.com\n\nTimes may change\; check before heading out.
+UID:984b9d76675d03f06237b2f60a1a4d110d487b23@around-the-grounds
+DESCRIPTION:Original event: Dinner: TBD\n\nCurated by Ballard Food Trucks.
+ \nSee the latest schedule and explore more events:\nhttps://ballardfoodtru
+ cks.com\n\nTimes may change\; check before heading out.
 LOCATION:Chuck's Hop Shop Greenwood
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com

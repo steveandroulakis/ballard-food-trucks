@@ -650,7 +650,7 @@
     },
     {
       "date": "2026-12-26T00:00:00",
-      "description": "Original event: Dinner: Sabor Boricua",
+      "description": "Original event: Dinner: TBD",
       "end_iso": "2026-12-26T20:00:00",
       "end_time": "8:00 PM PT",
       "end_time_raw": "8:00 PM",
@@ -659,8 +659,8 @@
       "start_iso": "2026-12-26T12:00:00",
       "start_time": "12:00 PM PT",
       "start_time_raw": "12:00 PM",
-      "title": "Sabor Boricua",
-      "vendor": "Sabor Boricua",
+      "title": "TBD",
+      "vendor": "TBD",
       "venue": "Chuck's Hop Shop Greenwood",
       "venue_key": "chucks-greenwood",
       "venue_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS8BmXLSrsUVJ1x_x8FslWooOXRLeEJV-Jq5NzhfUCI9TtO-qXr0ey2BzY8KI-GflT7ekl5015XX3uj/pub?gid=1258996532&single=true&output=csv"
@@ -810,5 +810,5 @@
   "timezone_label": "PT",
   "timezone_note": "All event times are in Pacific Time (PT).",
   "total_events": 47,
-  "updated": "2026-12-19T23:10:01.334427+00:00"
+  "updated": "2026-12-20T00:10:02.584764+00:00"
 }
