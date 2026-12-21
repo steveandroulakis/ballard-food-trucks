@@ -487,19 +487,6 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:MOMO Express
-DTSTART:20261222T010000Z
-DTEND:20261222T050000Z
-DTSTAMP:20261222T010000Z
-UID:816892e989e4d31b01a2e174f59c549fe1563d47@around-the-grounds
-DESCRIPTION:Cuisine: Asian\, BBQ\, Sandwiches\n\nCurated by Ballard Food T
- rucks.\nSee the latest schedule and explore more events:\nhttps://ballardf
- oodtrucks.com\n\nTimes may change\; check before heading out.
-LOCATION:Saleh's Corner
-TRANSP:TRANSPARENT
-URL:https://ballardfoodtrucks.com
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Plaza Garcia Express
 DTSTART:20261223T010000Z
 DTEND:20261223T050000Z
