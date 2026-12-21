@@ -190,19 +190,6 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Plaza Garcia
-DTSTART:20261222T000000Z
-DTEND:20261222T040000Z
-DTSTAMP:20261222T000000Z
-UID:c182d873d1dd8cbfca291cd2a2138e6b3f2dbc0e@around-the-grounds
-DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
- xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
- heck before heading out.
-LOCATION:Obec Brewing
-TRANSP:TRANSPARENT
-URL:https://ballardfoodtrucks.com
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:La Riviera Maya
 DTSTART:20261222T000000Z
 DTEND:20261222T040000Z
