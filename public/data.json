@@ -683,23 +683,6 @@
       "venue_url": "https://www.seattlefoodtruck.com/api/events"
     },
     {
-      "date": "2026-12-26T17:00:00",
-      "description": "Cuisine: Italian, Pizza",
-      "end_iso": "2026-12-26T21:00:00",
-      "end_time": "9:00 PM PT",
-      "end_time_raw": "9:00 PM",
-      "extraction_method": "api",
-      "location": "Saleh's Corner",
-      "start_iso": "2026-12-26T17:00:00",
-      "start_time": "5:00 PM PT",
-      "start_time_raw": "5:00 PM",
-      "title": "Oskar's Pizza",
-      "vendor": "Oskar's Pizza",
-      "venue": "Saleh's Corner",
-      "venue_key": "salehs-corner",
-      "venue_url": "https://www.seattlefoodtruck.com/api/events"
-    },
-    {
       "date": "2026-12-27T17:00:00",
       "description": "Cuisine: Asian, Thai, Vegetarian",
       "end_iso": "2026-12-27T21:00:00",
@@ -741,6 +724,6 @@
   "timezone": "America/Los_Angeles",
   "timezone_label": "PT",
   "timezone_note": "All event times are in Pacific Time (PT).",
-  "total_events": 43,
-  "updated": "2026-12-21T22:10:03.702479+00:00"
+  "total_events": 42,
+  "updated": "2026-12-21T23:10:03.039263+00:00"
 }
