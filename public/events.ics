@@ -422,6 +422,84 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Chick'n Fix
+DTSTART:20261224T010000Z
+DTEND:20261224T050000Z
+DTSTAMP:20261224T010000Z
+UID:fbb009d1cef6a8d9c1b472570d1a6699380a2587@around-the-grounds
+DESCRIPTION:Original event: Dinner: Chick'n Fix\n\nCurated by Ballard Food
+  Trucks.\nSee the latest schedule and explore more events:\nhttps://ballar
+ dfoodtrucks.com\n\nTimes may change\; check before heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TBD
+DTSTART:20261226T200000Z
+DTEND:20261227T040000Z
+DTSTAMP:20261226T200000Z
+UID:984b9d76675d03f06237b2f60a1a4d110d487b23@around-the-grounds
+DESCRIPTION:Original event: Dinner: TBD\n\nCurated by Ballard Food Trucks.
+ \nSee the latest schedule and explore more events:\nhttps://ballardfoodtru
+ cks.com\n\nTimes may change\; check before heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Momo Express
+DTSTART:20261227T200000Z
+DTEND:20261228T040000Z
+DTSTAMP:20261227T200000Z
+UID:00c96ef0fa1230fedc44a910e2d4d79ceb755eaa@around-the-grounds
+DESCRIPTION:Original event: Momo Express\n\nCurated by Ballard Food Trucks
+ .\nSee the latest schedule and explore more events:\nhttps://ballardfoodtr
+ ucks.com\n\nTimes may change\; check before heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kathmandu Momocha
+DTSTART:20261229T010000Z
+DTEND:20261229T050000Z
+DTSTAMP:20261229T010000Z
+UID:6de61c91fb51f828d247598ffe6029a10447c68b@around-the-grounds
+DESCRIPTION:Original event: Dinner: Kathmandu Momocha\n\nCurated by Ballar
+ d Food Trucks.\nSee the latest schedule and explore more events:\nhttps://
+ ballardfoodtrucks.com\n\nTimes may change\; check before heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kaosamai Thai
+DTSTART:20261230T010000Z
+DTEND:20261230T050000Z
+DTSTAMP:20261230T010000Z
+UID:1a272093e2eb600477ea4f6603163c0cd5b12fd0@around-the-grounds
+DESCRIPTION:Original event: Dinner: Kaosamai Thai\n\nCurated by Ballard Fo
+ od Trucks.\nSee the latest schedule and explore more events:\nhttps://ball
+ ardfoodtrucks.com\n\nTimes may change\; check before heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chick'n Fix
+DTSTART:20261231T010000Z
+DTEND:20261231T050000Z
+DTSTAMP:20261231T010000Z
+UID:8622b16b7e4f917f47bbff969f92a864abc8fc44@around-the-grounds
+DESCRIPTION:Original event: Dinner: Chick'n Fix\n\nCurated by Ballard Food
+  Trucks.\nSee the latest schedule and explore more events:\nhttps://ballar
+ dfoodtrucks.com\n\nTimes may change\; check before heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Theo's Gyros
 DTSTART:20261224T010000Z
 DTEND:20261224T050000Z
