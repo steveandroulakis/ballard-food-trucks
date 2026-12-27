@@ -1,6 +1,8 @@
 {
   "calendar_max_timed_hours": 12,
-  "errors": [],
+  "errors": [
+    "Failed to fetch information for: Chuck's Hop Shop Greenwood"
+  ],
   "events": [
     {
       "date": "2026-12-26T00:00:00",
@@ -13,8 +15,8 @@
       "start_iso": "2026-12-26T13:00:00",
       "start_time": "1:00 PM PT",
       "start_time_raw": "1:00 PM",
-      "title": "No Truck Today",
-      "vendor": "No Truck Today",
+      "title": "Tat's Truck",
+      "vendor": "Tat's Truck",
       "venue": "Stoup Brewing - Ballard",
       "venue_key": "stoup-ballard",
       "venue_url": "https://www.stoupbrewing.com/ballard/"
@@ -513,108 +515,6 @@
       "venue_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRaaJmiJ4YrKmvwiFdsHYij1kLUVP6394gMrTPpgHwu1zTtM5aoIy9JfLyeK4WrLLDDiHcFRAtbZci_/pub?output=csv"
     },
     {
-      "date": "2026-12-26T00:00:00",
-      "description": "Original event: Dinner: TBD",
-      "end_iso": "2026-12-26T20:00:00",
-      "end_time": "8:00 PM PT",
-      "end_time_raw": "8:00 PM",
-      "extraction_method": "html",
-      "location": "Chuck's Hop Shop Greenwood",
-      "start_iso": "2026-12-26T12:00:00",
-      "start_time": "12:00 PM PT",
-      "start_time_raw": "12:00 PM",
-      "title": "TBD",
-      "vendor": "TBD",
-      "venue": "Chuck's Hop Shop Greenwood",
-      "venue_key": "chucks-greenwood",
-      "venue_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS8BmXLSrsUVJ1x_x8FslWooOXRLeEJV-Jq5NzhfUCI9TtO-qXr0ey2BzY8KI-GflT7ekl5015XX3uj/pub?gid=1258996532&single=true&output=csv"
-    },
-    {
-      "date": "2026-12-27T00:00:00",
-      "description": "Original event: Momo Express",
-      "end_iso": "2026-12-27T20:00:00",
-      "end_time": "8:00 PM PT",
-      "end_time_raw": "8:00 PM",
-      "extraction_method": "html",
-      "location": "Chuck's Hop Shop Greenwood",
-      "start_iso": "2026-12-27T12:00:00",
-      "start_time": "12:00 PM PT",
-      "start_time_raw": "12:00 PM",
-      "title": "Momo Express",
-      "vendor": "Momo Express",
-      "venue": "Chuck's Hop Shop Greenwood",
-      "venue_key": "chucks-greenwood",
-      "venue_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS8BmXLSrsUVJ1x_x8FslWooOXRLeEJV-Jq5NzhfUCI9TtO-qXr0ey2BzY8KI-GflT7ekl5015XX3uj/pub?gid=1258996532&single=true&output=csv"
-    },
-    {
-      "date": "2026-12-28T00:00:00",
-      "description": "Original event: Dinner: Kathmandu Momocha",
-      "end_iso": "2026-12-28T21:00:00",
-      "end_time": "9:00 PM PT",
-      "end_time_raw": "9:00 PM",
-      "extraction_method": "html",
-      "location": "Chuck's Hop Shop Greenwood",
-      "start_iso": "2026-12-28T17:00:00",
-      "start_time": "5:00 PM PT",
-      "start_time_raw": "5:00 PM",
-      "title": "Kathmandu Momocha",
-      "vendor": "Kathmandu Momocha",
-      "venue": "Chuck's Hop Shop Greenwood",
-      "venue_key": "chucks-greenwood",
-      "venue_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS8BmXLSrsUVJ1x_x8FslWooOXRLeEJV-Jq5NzhfUCI9TtO-qXr0ey2BzY8KI-GflT7ekl5015XX3uj/pub?gid=1258996532&single=true&output=csv"
-    },
-    {
-      "date": "2026-12-29T00:00:00",
-      "description": "Original event: Dinner: Kaosamai Thai",
-      "end_iso": "2026-12-29T21:00:00",
-      "end_time": "9:00 PM PT",
-      "end_time_raw": "9:00 PM",
-      "extraction_method": "html",
-      "location": "Chuck's Hop Shop Greenwood",
-      "start_iso": "2026-12-29T17:00:00",
-      "start_time": "5:00 PM PT",
-      "start_time_raw": "5:00 PM",
-      "title": "Kaosamai Thai",
-      "vendor": "Kaosamai Thai",
-      "venue": "Chuck's Hop Shop Greenwood",
-      "venue_key": "chucks-greenwood",
-      "venue_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS8BmXLSrsUVJ1x_x8FslWooOXRLeEJV-Jq5NzhfUCI9TtO-qXr0ey2BzY8KI-GflT7ekl5015XX3uj/pub?gid=1258996532&single=true&output=csv"
-    },
-    {
-      "date": "2026-12-30T00:00:00",
-      "description": "Original event: Dinner: Chick'n Fix",
-      "end_iso": "2026-12-30T21:00:00",
-      "end_time": "9:00 PM PT",
-      "end_time_raw": "9:00 PM",
-      "extraction_method": "html",
-      "location": "Chuck's Hop Shop Greenwood",
-      "start_iso": "2026-12-30T17:00:00",
-      "start_time": "5:00 PM PT",
-      "start_time_raw": "5:00 PM",
-      "title": "Chick'n Fix",
-      "vendor": "Chick'n Fix",
-      "venue": "Chuck's Hop Shop Greenwood",
-      "venue_key": "chucks-greenwood",
-      "venue_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS8BmXLSrsUVJ1x_x8FslWooOXRLeEJV-Jq5NzhfUCI9TtO-qXr0ey2BzY8KI-GflT7ekl5015XX3uj/pub?gid=1258996532&single=true&output=csv"
-    },
-    {
-      "date": "2027-01-02T00:00:00",
-      "description": "Original event: Tat's Deli",
-      "end_iso": "2027-01-02T19:00:00",
-      "end_time": "7:00 PM PT",
-      "end_time_raw": "7:00 PM",
-      "extraction_method": "html",
-      "location": "Chuck's Hop Shop Greenwood",
-      "start_iso": "2027-01-02T12:00:00",
-      "start_time": "12:00 PM PT",
-      "start_time_raw": "12:00 PM",
-      "title": "Tat's Deli",
-      "vendor": "Tat's Deli",
-      "venue": "Chuck's Hop Shop Greenwood",
-      "venue_key": "chucks-greenwood",
-      "venue_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS8BmXLSrsUVJ1x_x8FslWooOXRLeEJV-Jq5NzhfUCI9TtO-qXr0ey2BzY8KI-GflT7ekl5015XX3uj/pub?gid=1258996532&single=true&output=csv"
-    },
-    {
       "date": "2026-12-26T17:00:00",
       "description": "Cuisine: Hamburgers, Sandwiches",
       "end_iso": "2026-12-26T21:00:00",
@@ -724,6 +624,6 @@
   "timezone": "America/Los_Angeles",
   "timezone_label": "PT",
   "timezone_note": "All event times are in Pacific Time (PT).",
-  "total_events": 42,
-  "updated": "2026-12-26T23:10:02.797881+00:00"
+  "total_events": 36,
+  "updated": "2026-12-27T00:11:00.951761+00:00"
 }
