@@ -177,11 +177,11 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Closed For Deep Cleaning
+SUMMARY:Closed For A Post Holiday Glow Up
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 DTSTAMP:20270104T000000Z
-UID:a78f73a0af895bb11b19bfb32984ca5ebf68f126@around-the-grounds
+UID:a2f31d80ee6e70700ccc81b2b6000d744f07d369@around-the-grounds
 DESCRIPTION:Hours uncertain - check the schedule. Shown as an all-day entr
  y\, not all-day service.\nReported hours (parsed): 2027-01-04 12:00 PST - 
  2027-01-07 22:00 PST.\nSource: https://www.bbycballard.com/food-trucks-1-1
