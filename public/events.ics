@@ -250,104 +250,104 @@ URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tacos And Burgers Express
-DTSTART:20261229T170000Z
-DTEND:20261230T050000Z
-DTSTAMP:20261229T170000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261229T000000Z
 UID:42a3727d46d6664b2c919d76603cd29dc6679be6@around-the-grounds
-DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
- xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
- heck before heading out.
+DESCRIPTION:Hours not published.\n\nCurated by Ballard Food Trucks.\nSee t
+ he latest schedule and explore more events:\nhttps://ballardfoodtrucks.com
+ \n\nTimes may change\; check before heading out.
 LOCATION:Channel Marker Cider
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tacos And Burgers Express
-DTSTART:20261230T170000Z
-DTEND:20261231T050000Z
-DTSTAMP:20261230T170000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261230T000000Z
 UID:dcaf0dd766d9d8cb030bb937e40d0c7b54d7d59b@around-the-grounds
-DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
- xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
- heck before heading out.
+DESCRIPTION:Hours not published.\n\nCurated by Ballard Food Trucks.\nSee t
+ he latest schedule and explore more events:\nhttps://ballardfoodtrucks.com
+ \n\nTimes may change\; check before heading out.
 LOCATION:Channel Marker Cider
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tacos And Burgers Express
-DTSTART:20261231T170000Z
-DTEND:20270101T050000Z
-DTSTAMP:20261231T170000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261231T000000Z
 UID:785ac99c710ce75241df244eca82dd2264544c65@around-the-grounds
-DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
- xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
- heck before heading out.
+DESCRIPTION:Hours not published.\n\nCurated by Ballard Food Trucks.\nSee t
+ he latest schedule and explore more events:\nhttps://ballardfoodtrucks.com
+ \n\nTimes may change\; check before heading out.
 LOCATION:Channel Marker Cider
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tacos And Burgers Express
-DTSTART:20270101T170000Z
-DTEND:20270102T050000Z
-DTSTAMP:20270101T170000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20270101T000000Z
 UID:1468ec3d107692953987bd304932f6084633f736@around-the-grounds
-DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
- xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
- heck before heading out.
+DESCRIPTION:Hours not published.\n\nCurated by Ballard Food Trucks.\nSee t
+ he latest schedule and explore more events:\nhttps://ballardfoodtrucks.com
+ \n\nTimes may change\; check before heading out.
 LOCATION:Channel Marker Cider
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tacos And Burgers Express
-DTSTART:20270102T170000Z
-DTEND:20270103T050000Z
-DTSTAMP:20270102T170000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+DTSTAMP:20270102T000000Z
 UID:ca1f34d4855187ee1a45287fece2fd9de4d73f7b@around-the-grounds
-DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
- xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
- heck before heading out.
+DESCRIPTION:Hours not published.\n\nCurated by Ballard Food Trucks.\nSee t
+ he latest schedule and explore more events:\nhttps://ballardfoodtrucks.com
+ \n\nTimes may change\; check before heading out.
 LOCATION:Channel Marker Cider
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tacos And Burgers Express
-DTSTART:20270103T170000Z
-DTEND:20270104T050000Z
-DTSTAMP:20270103T170000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20270103T000000Z
 UID:9b5a19db7e831650ece7fc33efed6cefa0f9c368@around-the-grounds
-DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
- xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
- heck before heading out.
+DESCRIPTION:Hours not published.\n\nCurated by Ballard Food Trucks.\nSee t
+ he latest schedule and explore more events:\nhttps://ballardfoodtrucks.com
+ \n\nTimes may change\; check before heading out.
 LOCATION:Channel Marker Cider
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tacos And Burgers Express
-DTSTART:20270104T170000Z
-DTEND:20270105T050000Z
-DTSTAMP:20270104T170000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+DTSTAMP:20270104T000000Z
 UID:94a6ab92cf87c345ba43a68c6c6dc2a8f976a44f@around-the-grounds
-DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
- xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
- heck before heading out.
+DESCRIPTION:Hours not published.\n\nCurated by Ballard Food Trucks.\nSee t
+ he latest schedule and explore more events:\nhttps://ballardfoodtrucks.com
+ \n\nTimes may change\; check before heading out.
 LOCATION:Channel Marker Cider
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tacos And Burgers Express
-DTSTART:20270105T170000Z
-DTEND:20270106T050000Z
-DTSTAMP:20270105T170000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+DTSTAMP:20270105T000000Z
 UID:0b6b4cd14ffbb3f8cf1da386c6eb1fb6d5533135@around-the-grounds
-DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
- xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
- heck before heading out.
+DESCRIPTION:Hours not published.\n\nCurated by Ballard Food Trucks.\nSee t
+ he latest schedule and explore more events:\nhttps://ballardfoodtrucks.com
+ \n\nTimes may change\; check before heading out.
 LOCATION:Channel Marker Cider
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
