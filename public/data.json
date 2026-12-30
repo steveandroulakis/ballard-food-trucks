@@ -479,6 +479,40 @@
       "venue_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS8BmXLSrsUVJ1x_x8FslWooOXRLeEJV-Jq5NzhfUCI9TtO-qXr0ey2BzY8KI-GflT7ekl5015XX3uj/pub?gid=1258996532&single=true&output=csv"
     },
     {
+      "date": "2026-12-31T00:00:00",
+      "description": "Original event: No Food Truck (Holiday)",
+      "end_iso": null,
+      "end_time": null,
+      "end_time_raw": null,
+      "extraction_method": "html",
+      "location": "Chuck's Hop Shop Greenwood",
+      "start_iso": null,
+      "start_time": null,
+      "start_time_raw": null,
+      "title": "No Food Truck (Holiday)",
+      "vendor": "No Food Truck (Holiday)",
+      "venue": "Chuck's Hop Shop Greenwood",
+      "venue_key": "chucks-greenwood",
+      "venue_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS8BmXLSrsUVJ1x_x8FslWooOXRLeEJV-Jq5NzhfUCI9TtO-qXr0ey2BzY8KI-GflT7ekl5015XX3uj/pub?gid=1258996532&single=true&output=csv"
+    },
+    {
+      "date": "2027-01-01T00:00:00",
+      "description": "Original event: No Food Truck (Holiday)",
+      "end_iso": null,
+      "end_time": null,
+      "end_time_raw": null,
+      "extraction_method": "html",
+      "location": "Chuck's Hop Shop Greenwood",
+      "start_iso": null,
+      "start_time": null,
+      "start_time_raw": null,
+      "title": "No Food Truck (Holiday)",
+      "vendor": "No Food Truck (Holiday)",
+      "venue": "Chuck's Hop Shop Greenwood",
+      "venue_key": "chucks-greenwood",
+      "venue_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS8BmXLSrsUVJ1x_x8FslWooOXRLeEJV-Jq5NzhfUCI9TtO-qXr0ey2BzY8KI-GflT7ekl5015XX3uj/pub?gid=1258996532&single=true&output=csv"
+    },
+    {
       "date": "2027-01-02T00:00:00",
       "description": "Original event: Tat's Deli",
       "end_iso": "2027-01-02T19:00:00",
@@ -622,6 +656,6 @@
   "timezone": "America/Los_Angeles",
   "timezone_label": "PT",
   "timezone_note": "All event times are in Pacific Time (PT).",
-  "total_events": 36,
-  "updated": "2026-12-30T01:10:03.053474+00:00"
+  "total_events": 38,
+  "updated": "2026-12-30T02:10:03.062631+00:00"
 }

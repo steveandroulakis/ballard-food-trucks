@@ -379,6 +379,34 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:No Food Truck (Holiday)
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261231T000000Z
+UID:aba234dff07eabdf6ce1a8e4e0567ef62bdc6a72@around-the-grounds
+DESCRIPTION:Original event: No Food Truck (Holiday)\n\nHours not published
+ .\n\nCurated by Ballard Food Trucks.\nSee the latest schedule and explore 
+ more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; check be
+ fore heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No Food Truck (Holiday)
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20270101T000000Z
+UID:71ab2bafa4a5adb57ee050bb4549943dfee1c539@around-the-grounds
+DESCRIPTION:Original event: No Food Truck (Holiday)\n\nHours not published
+ .\n\nCurated by Ballard Food Trucks.\nSee the latest schedule and explore 
+ more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; check be
+ fore heading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Tat's Deli
 DTSTART:20270102T200000Z
 DTEND:20270103T030000Z
