@@ -8,11 +8,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-SUMMARY:Tacos & Beer
+SUMMARY:Impeccable Chicken
 DTSTART:20261230T010000Z
 DTEND:20261230T040000Z
 DTSTAMP:20261230T010000Z
-UID:8630f91c7849c8156ad04bdeab8ae217a3918ad4@around-the-grounds
+UID:ae6c1b26ca2d518e5254cf7430d8ed7beaf8e10f@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
@@ -21,11 +21,11 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Impeccable Chicken
+SUMMARY:Kottu Seattle
 DTSTART:20261231T010000Z
 DTEND:20261231T040000Z
 DTSTAMP:20261231T010000Z
-UID:184ff2af759793408c643048129537c85585b0c3@around-the-grounds
+UID:c2e94360327983118190f0ec9d598dfdf105ca4b@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
@@ -36,7 +36,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Johnson BBQ Provisions
 DTSTART:20270101T010000Z
-DTEND:20270101T040000Z
+DTEND:20270101T050000Z
 DTSTAMP:20270101T010000Z
 UID:974fd57626a29a0eec3a1a76b21e301574041b79@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
@@ -47,24 +47,11 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Off the Rez
-DTSTART:20270102T010000Z
-DTEND:20270102T050000Z
-DTSTAMP:20270102T010000Z
-UID:2109b3b03a6b12f9f13885cafef91c8d8e369b4b@around-the-grounds
-DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
- xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
- heck before heading out.
-LOCATION:Stoup Brewing - Ballard
-TRANSP:TRANSPARENT
-URL:https://ballardfoodtrucks.com
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Georgia's Greek
-DTSTART:20270102T210000Z
-DTEND:20270103T040000Z
-DTSTAMP:20270102T210000Z
-UID:80c43b87376f0a95f7d978a9c2fa8ec4deb216bc@around-the-grounds
+DTSTART:20270101T210000Z
+DTEND:20270102T040000Z
+DTSTAMP:20270101T210000Z
+UID:497d7dab4c511f67fb45893d4d15f137a9c69247@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
@@ -74,10 +61,10 @@ URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:El Pirata Tortas Y Burritos / Now Make Me A Sandwich
-DTSTART:20270103T210000Z
-DTEND:20270104T030000Z
-DTSTAMP:20270103T210000Z
-UID:979bdbfe9a4bce60eae64f02a09cddac5ec0b647@around-the-grounds
+DTSTART:20270102T210000Z
+DTEND:20270103T030000Z
+DTSTAMP:20270102T210000Z
+UID:b8b219e8486eafed4b40e56b27dd6508b17694ea@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
@@ -87,10 +74,10 @@ URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Where Ya At Matt
-DTSTART:20270105T010000Z
-DTEND:20270105T040000Z
-DTSTAMP:20270105T010000Z
-UID:9545e71d9144a86db908e5f63906334688479af1@around-the-grounds
+DTSTART:20270104T010000Z
+DTEND:20270104T040000Z
+DTSTAMP:20270104T010000Z
+UID:044d5be1ac2c823e55de002a394fba051c55acd0@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
@@ -100,10 +87,23 @@ URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Max's Burgers & Wings
+DTSTART:20270105T010000Z
+DTEND:20270105T040000Z
+DTSTAMP:20270105T010000Z
+UID:ae5dff3793e691dfb7d9629556a131469b3dfe5d@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Stoup Brewing - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:El Gran Taco
 DTSTART:20270106T010000Z
 DTEND:20270106T040000Z
 DTSTAMP:20270106T010000Z
-UID:92ebde8cb55e373fce73a4ec246ba36b7fe7ef48@around-the-grounds
+UID:1f24cdf92d59ff4ea15ab6910e4fcc0524a8612a@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
