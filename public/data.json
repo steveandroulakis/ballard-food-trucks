@@ -1,5 +1,5 @@
 {
-  "calendar_max_timed_hours": 12,
+  "calendar_max_timed_hours": 10,
   "errors": [],
   "events": [
     {
@@ -674,5 +674,5 @@
   "timezone_label": "PT",
   "timezone_note": "All event times are in Pacific Time (PT).",
   "total_events": 39,
-  "updated": "2026-12-30T23:10:06.229267+00:00"
+  "updated": "2026-12-30T23:52:38.128859+00:00"
 }
