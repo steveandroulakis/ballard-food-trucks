@@ -521,17 +521,4 @@ LOCATION:Saleh's Corner
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Theo's Gyros
-DTSTART:20270107T010000Z
-DTEND:20270107T050000Z
-DTSTAMP:20270107T010000Z
-UID:397e26313acdc69200abc1c09b9d3bbdc2d246a6@around-the-grounds
-DESCRIPTION:Cuisine: Greek\, Gyro\, Halal\n\nCurated by Ballard Food Truck
- s.\nSee the latest schedule and explore more events:\nhttps://ballardfoodt
- rucks.com\n\nTimes may change\; check before heading out.
-LOCATION:Saleh's Corner
-TRANSP:TRANSPARENT
-URL:https://ballardfoodtrucks.com
-END:VEVENT
 END:VCALENDAR

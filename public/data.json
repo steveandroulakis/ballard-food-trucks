@@ -664,23 +664,6 @@
       "venue": "Saleh's Corner",
       "venue_key": "salehs-corner",
       "venue_url": "https://www.seattlefoodtruck.com/api/events"
-    },
-    {
-      "date": "2027-01-06T17:00:00",
-      "description": "Cuisine: Greek, Gyro, Halal",
-      "end_iso": "2027-01-06T21:00:00",
-      "end_time": "9:00 PM PT",
-      "end_time_raw": "9:00 PM",
-      "extraction_method": "api",
-      "location": "Saleh's Corner",
-      "start_iso": "2027-01-06T17:00:00",
-      "start_time": "5:00 PM PT",
-      "start_time_raw": "5:00 PM",
-      "title": "Theo's Gyros",
-      "vendor": "Theo's Gyros",
-      "venue": "Saleh's Corner",
-      "venue_key": "salehs-corner",
-      "venue_url": "https://www.seattlefoodtruck.com/api/events"
     }
   ],
   "haiku": null,
@@ -690,6 +673,6 @@
   "timezone": "America/Los_Angeles",
   "timezone_label": "PT",
   "timezone_note": "All event times are in Pacific Time (PT).",
-  "total_events": 40,
-  "updated": "2026-12-30T22:10:02.295558+00:00"
+  "total_events": 39,
+  "updated": "2026-12-30T23:10:06.229267+00:00"
 }
