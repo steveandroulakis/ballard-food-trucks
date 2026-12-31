@@ -139,23 +139,6 @@
       "venue_url": "https://www.stoupbrewing.com/ballard/"
     },
     {
-      "date": "2026-12-31T12:00:00.336000",
-      "description": null,
-      "end_iso": "2026-12-31T17:00:00.336000",
-      "end_time": "5:00 PM PT",
-      "end_time_raw": "5:00 PM",
-      "extraction_method": "html",
-      "location": "Yonder Cider & Bale Breaker - Ballard",
-      "start_iso": "2026-12-31T12:00:00.336000",
-      "start_time": "12:00 PM PT",
-      "start_time_raw": "12:00 PM",
-      "title": "Tacos & Beer",
-      "vendor": "Tacos & Beer",
-      "venue": "Yonder Cider & Bale Breaker - Ballard",
-      "venue_key": "yonder-balebreaker",
-      "venue_url": "https://www.bbycballard.com/food-trucks-1-1"
-    },
-    {
       "date": "2026-12-31T12:00:00.664000",
       "description": null,
       "end_iso": "2026-12-31T18:00:00.664000",
@@ -622,6 +605,6 @@
   "timezone": "America/Los_Angeles",
   "timezone_label": "PT",
   "timezone_note": "All event times are in Pacific Time (PT).",
-  "total_events": 36,
-  "updated": "2026-12-31T20:10:02.171074+00:00"
+  "total_events": 35,
+  "updated": "2026-12-31T21:10:02.159851+00:00"
 }
