@@ -492,4 +492,17 @@ LOCATION:Saleh's Corner
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tacos el Alebrije
+DTSTART:20270107T010000Z
+DTEND:20270107T050000Z
+DTSTAMP:20270107T010000Z
+UID:68260e21f271629be8c3294fd52d7b74e6825754@around-the-grounds
+DESCRIPTION:Cuisine: Latin American\, Mexican\, Tacos\n\nCurated by Ballar
+ d Food Trucks.\nSee the latest schedule and explore more events:\nhttps://
+ ballardfoodtrucks.com\n\nTimes may change\; check before heading out.
+LOCATION:Saleh's Corner
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
 END:VCALENDAR
