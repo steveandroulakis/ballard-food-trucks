@@ -125,6 +125,19 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Tacos & Beer
+DTSTART:20261231T200000Z
+DTEND:20270101T010000Z
+DTSTAMP:20261231T200000Z
+UID:29957c748656370883ebe1dc1e71839e339f9e22@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Closing Early NYE
 DTSTART:20261231T200000Z
 DTEND:20270101T020000Z
