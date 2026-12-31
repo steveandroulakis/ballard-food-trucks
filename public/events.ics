@@ -441,14 +441,14 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Oskar's Pizza
+SUMMARY:Pumpkin Thai
 DTSTART:20270103T010000Z
 DTEND:20270103T050000Z
 DTSTAMP:20270103T010000Z
-UID:e3b942946fafa6ac410c15e863d61d80485fc4a6@around-the-grounds
-DESCRIPTION:Cuisine: Italian\, Pizza\n\nCurated by Ballard Food Trucks.\nS
- ee the latest schedule and explore more events:\nhttps://ballardfoodtrucks
- .com\n\nTimes may change\; check before heading out.
+UID:3ac81f618cecf4c7c657ff88ea9a3b66ee2465c9@around-the-grounds
+DESCRIPTION:Cuisine: Asian\, Thai\, Vegetarian\n\nCurated by Ballard Food 
+ Trucks.\nSee the latest schedule and explore more events:\nhttps://ballard
+ foodtrucks.com\n\nTimes may change\; check before heading out.
 LOCATION:Saleh's Corner
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com

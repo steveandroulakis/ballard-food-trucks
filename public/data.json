@@ -565,7 +565,7 @@
     },
     {
       "date": "2027-01-02T17:00:00",
-      "description": "Cuisine: Italian, Pizza",
+      "description": "Cuisine: Asian, Thai, Vegetarian",
       "end_iso": "2027-01-02T21:00:00",
       "end_time": "9:00 PM PT",
       "end_time_raw": "9:00 PM",
@@ -574,8 +574,8 @@
       "start_iso": "2027-01-02T17:00:00",
       "start_time": "5:00 PM PT",
       "start_time_raw": "5:00 PM",
-      "title": "Oskar's Pizza",
-      "vendor": "Oskar's Pizza",
+      "title": "Pumpkin Thai",
+      "vendor": "Pumpkin Thai",
       "venue": "Saleh's Corner",
       "venue_key": "salehs-corner",
       "venue_url": "https://www.seattlefoodtruck.com/api/events"
@@ -640,5 +640,5 @@
   "timezone_label": "PT",
   "timezone_note": "All event times are in Pacific Time (PT).",
   "total_events": 37,
-  "updated": "2026-12-31T04:10:02.240500+00:00"
+  "updated": "2026-12-31T05:10:02.230696+00:00"
 }
