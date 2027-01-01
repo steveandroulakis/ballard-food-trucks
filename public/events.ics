@@ -8,11 +8,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-SUMMARY:Johnson BBQ Provisions
+SUMMARY:Kottu Seattle
 DTSTART:20270101T010000Z
 DTEND:20270101T040000Z
 DTSTAMP:20270101T010000Z
-UID:974fd57626a29a0eec3a1a76b21e301574041b79@around-the-grounds
+UID:36405486f0460b19c8eca2bc79c1ca6d1eb5d940@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
@@ -112,14 +112,43 @@ TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Closing Early NYE
-DTSTART:20261231T200000Z
-DTEND:20270101T020000Z
-DTSTAMP:20261231T200000Z
-UID:509774d2104c7a1109f4439454644d39defc2083@around-the-grounds
+SUMMARY:Max’s Burgers & Wings
+DTSTART:20270102T213000Z
+DTEND:20270103T040000Z
+DTSTAMP:20270102T213000Z
+UID:c08dd433e1a0a9a5802b2a07f8759b0c609e24b3@around-the-grounds
 DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
  xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
  heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tacos & Beer
+DTSTART:20270103T200000Z
+DTEND:20270104T030000Z
+DTSTAMP:20270103T200000Z
+UID:f0d49075fc1f6c86766f7e2ea0d24648705ccbea@around-the-grounds
+DESCRIPTION:Curated by Ballard Food Trucks.\nSee the latest schedule and e
+ xplore more events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; c
+ heck before heading out.
+LOCATION:Yonder Cider & Bale Breaker - Ballard
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Closed For A Post Holiday Glow Up
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+DTSTAMP:20270104T000000Z
+UID:a2f31d80ee6e70700ccc81b2b6000d744f07d369@around-the-grounds
+DESCRIPTION:Hours uncertain - check the schedule. Shown as an all-day entr
+ y\, not all-day service.\nReported hours (parsed): 2027-01-04 12:00 PST - 
+ 2027-01-07 22:00 PST.\nSource: https://www.bbycballard.com/food-trucks-1-1
+ \n\nCurated by Ballard Food Trucks.\nSee the latest schedule and explore m
+ ore events:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; check bef
+ ore heading out.
 LOCATION:Yonder Cider & Bale Breaker - Ballard
 TRANSP:TRANSPARENT
 URL:https://ballardfoodtrucks.com
@@ -262,6 +291,20 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 DTSTAMP:20261231T000000Z
 UID:48177c1dbdefa74648a148c4100831632fbe4569@around-the-grounds
+DESCRIPTION:Original event: No Food Truck :(\n\nHours not published.\n\nCu
+ rated by Ballard Food Trucks.\nSee the latest schedule and explore more ev
+ ents:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; check before he
+ ading out.
+LOCATION:Chuck's Hop Shop Greenwood
+TRANSP:TRANSPARENT
+URL:https://ballardfoodtrucks.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No Food Truck :(
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20270101T000000Z
+UID:6a35344c0afe98edc6c24f8f08eae2fd0bf6d97a@around-the-grounds
 DESCRIPTION:Original event: No Food Truck :(\n\nHours not published.\n\nCu
  rated by Ballard Food Trucks.\nSee the latest schedule and explore more ev
  ents:\nhttps://ballardfoodtrucks.com\n\nTimes may change\; check before he
